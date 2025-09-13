@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-bottom: 10px;
+}
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin-top: 4px;
+}
+button {
+  background: #22c55e;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.hint {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
